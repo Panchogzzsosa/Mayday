@@ -1,0 +1,19 @@
+# Credenciales reales - NUNCA subir
+config/secrets.php
+
+# Dependencias (se regeneran con "composer install")
+vendor/
+
+# Contenido subido por usuarios
+uploads/images/*
+uploads/videos/*
+!uploads/images/.gitkeep
+!uploads/videos/.gitkeep
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editores / IDE
+.vscode/
+.idea/
